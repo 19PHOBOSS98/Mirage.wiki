@@ -1,3 +1,5 @@
+Type these in a Book&Quill in game and right click it on the Mirage projector to apply the following
+
 # GENERAL BOOK COMMANDS:
 ### * files:[frame1,frame2,...]
 specify which nbt file to project. Exclude the `.nbt` at the end of your file
