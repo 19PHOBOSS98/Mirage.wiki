@@ -6,3 +6,6 @@ Welcome to the Mirage wiki!
 
 ## Valkyrien Skies 2 Block Mass
 ... its 10.0kg
+
+## Video Tutorial Link:
+https://youtu.be/XtJSwktTuuw
