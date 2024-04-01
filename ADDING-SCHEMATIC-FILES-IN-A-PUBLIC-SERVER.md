@@ -6,3 +6,4 @@ Make sure that each NBT file will not crash your game when used on a Mirage Proj
 
 Remove any bad schematic file (cognitohazard) from the server.
 
+Mirage looks for NBT files in the game's `schematics` folder. You can change it over at the [config file].(https://github.com/19PHOBOSS98/Mirage/wiki/CONFIG-FILE-SETTINGS#schematicsdirectoryname)
